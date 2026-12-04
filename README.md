@@ -115,6 +115,8 @@ I enjoy building digital products, exploring new technologies, designing user in
 - SPSS
 - Google Antigravity
 - Expo
+- AutoCAD
+- Roblox Studio
 
 ---
 
