@@ -24,12 +24,12 @@ Hello! I'm **Satria Mahaputra**, an Informatics student and aspiring Software De
 
 I enjoy building digital products, exploring new technologies, designing user interfaces, and turning creative ideas into functional applications.
 
-- 🎓 Informatics Student at Universitas Sugeng Hartono
-- 💻 Interested in Full-Stack Development
+- 💻 Full-Stack Developer
 - 🎨 Passionate about UI/UX Design
-- 🎮 Exploring Game Development and 3D Technology
+- 🎮 Exploring and create Game Development and 3D Technology
 - 🚀 Building innovative digital solutions
 - 🌱 Always learning and improving my skills
+- 💲 Interactive marketing across all platforms
 
 ---
 
