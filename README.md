@@ -3,9 +3,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F172A,50:1E3A8A,100:2563EB&height=220&section=header&text=SATRIA%20MAHAPUTRA&fontSize=42&fontColor=FFFFFF&fontAlignY=45&desc=INFORMATICS%20STUDENT%20%7C%20SOFTWARE%20DEVELOPER&descSize=14&descAlignY=65&animation=fadeIn" width="100%"/>
+<img src="https://raw.githubusercontent.com/xriderz25/xriderz25/main/file_000000002d7082118edc95c088aaa68c.png" width="100%" alt="Satria Mahaputra Developer Banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;UI%2FUX+Designer;Game+Development+Enthusiast;Building+Ideas+Into+Digital+Experiences" />
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;UI%2FUX+Designer;Game+Development+Enthusiast;Building+Ideas+Into+Digital+Experiences" />
 
 <br/>
 
@@ -16,6 +18,7 @@
 ---
 
 ## 👨‍💻 About Me
+
 
 Hello! I'm **Satria Mahaputra**, an Informatics student and aspiring Software Developer from Indonesia.
 
