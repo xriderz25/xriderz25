@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/xriderz25/xriderz25/main/banner.gif" width="100%"/>" alt="Satria Mahaputra Banner"/>
+<img src="https://raw.githubusercontent.com/xriderz25/xriderz25/main/banner.gif" width="100%"/>"
 
 <br/>
 
