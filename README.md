@@ -3,13 +3,13 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/xriderz25/xriderz25/main/file_000000002d7082118edc95c088aaa68c.png" width="100%" alt="Satria Mahaputra Developer Banner"/>
+<img src="https://raw.githubusercontent.com/xriderz25/xriderz25/main/banner.gif" width="100%" alt="Satria Mahaputra Banner"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;UI%2FUX+Designer;Game+Development+Enthusiast;Building+Ideas+Into+Digital+Experiences" />
+### Full-Stack Developer | UI/UX Designer
 
-<br/>
+Building Ideas Into Digital Experiences.
 
 [![GitHub](https://img.shields.io/badge/GitHub-xriderz25-181717?style=for-the-badge&logo=github)](https://github.com/xriderz25)
 
