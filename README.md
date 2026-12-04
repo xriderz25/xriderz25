@@ -68,7 +68,7 @@ I enjoy building digital products, exploring new technologies, designing user in
 ### 🎮 Game Development & 3D
 
 <p>
-<img src="https://skillicons.dev/icons?i=unity,unreal,blender,cs,roblox studio" />
+<img src="https://skillicons.dev/icons?i=unity,unreal,blender,cs" />
 </p>
 
 ### ☁️ Cloud & Deployment
