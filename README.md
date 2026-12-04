@@ -68,7 +68,7 @@ I enjoy building digital products, exploring new technologies, designing user in
 ### 🎮 Game Development & 3D
 
 <p>
-<img src="https://skillicons.dev/icons?i=unity,unreal,blender,cs" />
+<img src="https://skillicons.dev/icons?i=unity,unreal,blender,cs,roblox studio" />
 </p>
 
 ### ☁️ Cloud & Deployment
@@ -80,7 +80,7 @@ I enjoy building digital products, exploring new technologies, designing user in
 ### 🐳 DevOps & Infrastructure
 
 <p>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,jenkins,terraform,githubactions,ansible" />
+<img src="https://skillicons.dev/icons?i=docker,linux,nginx,terraform,githubactions,ansible" />
 </p>
 
 ### 🔄 Version Control & Collaboration
@@ -116,7 +116,6 @@ I enjoy building digital products, exploring new technologies, designing user in
 - Google Antigravity
 - Expo
 - AutoCAD
-- Roblox Studio
 
 ---
 
