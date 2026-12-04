@@ -149,31 +149,6 @@ A UI/UX design project focused on fitness and digital user experiences.
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=xriderz25&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xriderz25&layout=compact&theme=tokyonight&hide_border=true" width="49%"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=xriderz25&theme=tokyonight&hide_border=true" width="70%"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=xriderz25&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-</div>
-
----
 
 ## 🎯 Currently Exploring
 
