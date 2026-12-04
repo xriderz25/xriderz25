@@ -20,7 +20,7 @@ Building Ideas Into Digital Experiences.
 ## 👨‍💻 About Me
 
 
-Hello! I'm **Satria Mahaputra**, an Informatics student and aspiring Software Developer from Indonesia.
+Hello! I'm **Satria Mahaputra**, an Full-Stack Developer and aspiring UI/UX Designer from Indonesia.
 
 I enjoy building digital products, exploring new technologies, designing user interfaces, and turning creative ideas into functional applications.
 
